@@ -9,3 +9,17 @@
 * Open for extension, closed for modification
 
 Entity Framework implemented Repository design pattern so **Why we need it ?!** 
+
+entity framework contains 
+Dbset represent repository contains add() , remove() ,  where()
+DbContext represent as unit of work contains saveChanges()
+
+Repository pattern ::
+   * minimize duplicate query logic 
+*    provides better separation of concerns
+*    decouples from persistence framework 
+
+
+
+
+
