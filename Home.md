@@ -7,3 +7,5 @@
 * separation of concerns
 
 * Open for extension, closed for modification
+
+Entity Framework implemented Repository design pattern so **Why we need it ?!** 
