@@ -19,6 +19,7 @@ Repository pattern ::
 *    provides better separation of concerns
 *    decouples from persistence framework 
 
+the entity framework return IQueryable so you need to write query to list it using .toList()
 
 
 
