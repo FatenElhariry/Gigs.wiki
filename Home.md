@@ -1,7 +1,9 @@
-JavaScript modular 
+* JavaScript modular 
 
-# develop towards abstract not concrete class 
+* develop towards abstract not concrete class 
 
-loosely coupled 
+* loosely coupled 
 
-separation of concerns
+* separation of concerns
+
+* Open for extension, closed for modification
