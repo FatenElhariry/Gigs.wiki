@@ -1,4 +1,4 @@
-unity 
-structure map
-autofac
-ninject 
+* unity 
+* structure map
+* autofac
+* ninject 
