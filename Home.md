@@ -22,7 +22,10 @@ Repository pattern ::
 the entity framework return IQueryable so you need to write query to list it using .toList()
 
 ### abstractions::
-  Entities , Dtos , ViewModels
+  Entities , Dtos , ViewModels and interfaces works with it 
+persistence ::
+   any concert class dependence on any other framework like entity framework 
+   applicationDbContext , Migrations  
 
 
 
