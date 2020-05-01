@@ -12,3 +12,7 @@ Example 2
 Consider a user interface form with a button. When the button is clicked, an event is fired. In response to the event, a private member of the form, whose type is simply an interface, has one of its methods called. The ‘new’ keyword is nowhere to be found in the click event handler. The implementation of the interface is provided when the form is created, through a process known as Dependency Injection. Likewise, if this method is providing key business logic, but also requires access to the system’s persistence layer, it, too may specify (explicitly in its constructor) one or more interfaces that it depends on, which may include implementations of the Repository pattern. No static method calls or ‘new’ keywords will exist in the business logic class’s method, either.
 
 Shifting from traditional, data-centric N-Tier architecture to a more domain-centric N-Tier architecture and potentially to the full application of Domain-Driven Design can yield great maintainability benefits for projects. The end result is a system that is loosely coupled, modular, and easily tested.
+
+
+# Persistence Ignorance
+> Domain objects shouldn't know about persistence concerns
